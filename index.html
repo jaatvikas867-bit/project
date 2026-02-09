@@ -1,11 +1,85 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>E-Commerce Store</title>
+  <script src="https://cdn.tailwindcss.com"></script>
 </head>
-<body>
-    <h1>Hello World</h1>
+<body class="bg-gray-100">
+
+  <!-- Navbar -->
+  <nav class="bg-white shadow">
+    <div class="max-w-7xl mx-auto px-4 py-4 flex justify-between items-center">
+      <h1 class="text-2xl font-bold text-indigo-600">MyStore</h1>
+      <ul class="flex space-x-6">
+        <li><a href="#" class="text-gray-700 hover:text-indigo-600">Home</a></li>
+        <li><a href="#" class="text-gray-700 hover:text-indigo-600">Shop</a></li>
+        <li><a href="#" class="text-gray-700 hover:text-indigo-600">Cart</a></li>
+        <li><a href="#" class="text-gray-700 hover:text-indigo-600">Contact</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section class="bg-indigo-600 text-white py-16">
+    <div class="max-w-7xl mx-auto px-4 text-center">
+      <h2 class="text-4xl font-bold mb-4">Welcome to MyStore</h2>
+      <p class="text-lg">Best products at the best prices</p>
+    </div>
+  </section>
+
+  <!-- Products -->
+  <section class="max-w-7xl mx-auto px-4 py-12">
+    <h3 class="text-3xl font-bold mb-8 text-center">Our Products</h3>
+
+    <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-6">
+
+      <!-- Product Card -->
+      <div class="bg-white rounded-lg shadow p-4">
+        <img src="https://via.placeholder.com/300" alt="Product" class="rounded mb-4">
+        <h4 class="font-semibold text-lg">Product Name</h4>
+        <p class="text-gray-600">$49.99</p>
+        <button class="mt-4 w-full bg-indigo-600 text-white py-2 rounded hover:bg-indigo-700">
+          Add to Cart
+        </button>
+      </div>
+
+      <!-- Duplicate Card -->
+      <div class="bg-white rounded-lg shadow p-4">
+        <img src="https://via.placeholder.com/300" alt="Product" class="rounded mb-4">
+        <h4 class="font-semibold text-lg">Product Name</h4>
+        <p class="text-gray-600">$59.99</p>
+        <button class="mt-4 w-full bg-indigo-600 text-white py-2 rounded hover:bg-indigo-700">
+          Add to Cart
+        </button>
+      </div>
+
+      <div class="bg-white rounded-lg shadow p-4">
+        <img src="https://via.placeholder.com/300" alt="Product" class="rounded mb-4">
+        <h4 class="font-semibold text-lg">Product Name</h4>
+        <p class="text-gray-600">$39.99</p>
+        <button class="mt-4 w-full bg-indigo-600 text-white py-2 rounded hover:bg-indigo-700">
+          Add to Cart
+        </button>
+      </div>
+
+      <div class="bg-white rounded-lg shadow p-4">
+        <img src="https://via.placeholder.com/300" alt="Product" class="rounded mb-4">
+        <h4 class="font-semibold text-lg">Product Name</h4>
+        <p class="text-gray-600">$29.99</p>
+        <button class="mt-4 w-full bg-indigo-600 text-white py-2 rounded hover:bg-indigo-700">
+          Add to Cart
+        </button>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-gray-800 text-white py-6 text-center">
+    <p>© 2026 MyStore. All rights reserved.</p>
+  </footer>
+
 </body>
 </html>
