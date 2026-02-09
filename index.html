@@ -1,85 +1,133 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>E-Commerce Store</title>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>MyStore - E-Commerce</title>
   <script src="https://cdn.tailwindcss.com"></script>
 </head>
+
 <body class="bg-gray-100">
 
   <!-- Navbar -->
-  <nav class="bg-white shadow">
+  <nav class="bg-white shadow-md">
     <div class="max-w-7xl mx-auto px-4 py-4 flex justify-between items-center">
       <h1 class="text-2xl font-bold text-indigo-600">MyStore</h1>
-      <ul class="flex space-x-6">
-        <li><a href="#" class="text-gray-700 hover:text-indigo-600">Home</a></li>
-        <li><a href="#" class="text-gray-700 hover:text-indigo-600">Shop</a></li>
-        <li><a href="#" class="text-gray-700 hover:text-indigo-600">Cart</a></li>
-        <li><a href="#" class="text-gray-700 hover:text-indigo-600">Contact</a></li>
+
+      <!-- Desktop Menu -->
+      <ul class="hidden md:flex space-x-6 font-medium">
+        <li><a href="#" class="hover:text-indigo-600">Home</a></li>
+        <li><a href="#" class="hover:text-indigo-600">Shop</a></li>
+        <li><a href="#" class="hover:text-indigo-600">Cart</a></li>
+        <li><a href="#" class="hover:text-indigo-600">Contact</a></li>
       </ul>
+
+      <!-- Mobile Menu Button -->
+      <button id="menuBtn" class="md:hidden text-2xl">☰</button>
+    </div>
+
+    <!-- Mobile Menu -->
+    <div id="mobileMenu" class="hidden md:hidden bg-white px-4 pb-4">
+      <a href="#" class="block py-2 border-b">Home</a>
+      <a href="#" class="block py-2 border-b">Shop</a>
+      <a href="#" class="block py-2 border-b">Cart</a>
+      <a href="#" class="block py-2">Contact</a>
     </div>
   </nav>
 
   <!-- Hero Section -->
-  <section class="bg-indigo-600 text-white py-16">
+  <section class="bg-indigo-600 text-white py-20">
     <div class="max-w-7xl mx-auto px-4 text-center">
-      <h2 class="text-4xl font-bold mb-4">Welcome to MyStore</h2>
-      <p class="text-lg">Best products at the best prices</p>
+      <h2 class="text-4xl md:text-5xl font-bold mb-4">
+        Shop Smart, Live Better
+      </h2>
+      <p class="text-lg md:text-xl mb-6">
+        Discover amazing products at unbeatable prices
+      </p>
+      <button class="bg-white text-indigo-600 px-6 py-3 rounded font-semibold hover:bg-gray-200">
+        Shop Now
+      </button>
     </div>
   </section>
 
-  <!-- Products -->
+  <!-- Products Section -->
   <section class="max-w-7xl mx-auto px-4 py-12">
-    <h3 class="text-3xl font-bold mb-8 text-center">Our Products</h3>
+    <h3 class="text-3xl font-bold text-center mb-10">Featured Products</h3>
 
-    <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-6">
+    <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-8">
 
       <!-- Product Card -->
-      <div class="bg-white rounded-lg shadow p-4">
-        <img src="https://via.placeholder.com/300" alt="Product" class="rounded mb-4">
-        <h4 class="font-semibold text-lg">Product Name</h4>
-        <p class="text-gray-600">$49.99</p>
-        <button class="mt-4 w-full bg-indigo-600 text-white py-2 rounded hover:bg-indigo-700">
-          Add to Cart
-        </button>
+      <div class="bg-white rounded-lg shadow hover:shadow-lg transition">
+        <img src="https://images.unsplash.com/photo-1511707171634-5f897ff02aa9"
+             class="w-full h-56 object-cover rounded-t-lg"
+             alt="Product">
+        <div class="p-4">
+          <h4 class="font-semibold text-lg">Smartphone</h4>
+          <p class="text-gray-600">$499.99</p>
+          <button class="mt-4 w-full bg-indigo-600 text-white py-2 rounded hover:bg-indigo-700">
+            Add to Cart
+          </button>
+        </div>
       </div>
 
-      <!-- Duplicate Card -->
-      <div class="bg-white rounded-lg shadow p-4">
-        <img src="https://via.placeholder.com/300" alt="Product" class="rounded mb-4">
-        <h4 class="font-semibold text-lg">Product Name</h4>
-        <p class="text-gray-600">$59.99</p>
-        <button class="mt-4 w-full bg-indigo-600 text-white py-2 rounded hover:bg-indigo-700">
-          Add to Cart
-        </button>
+      <div class="bg-white rounded-lg shadow hover:shadow-lg transition">
+        <img src="https://images.unsplash.com/photo-1523275335684-37898b6baf30"
+             class="w-full h-56 object-cover rounded-t-lg"
+             alt="Product">
+        <div class="p-4">
+          <h4 class="font-semibold text-lg">Smart Watch</h4>
+          <p class="text-gray-600">$199.99</p>
+          <button class="mt-4 w-full bg-indigo-600 text-white py-2 rounded hover:bg-indigo-700">
+            Add to Cart
+          </button>
+        </div>
       </div>
 
-      <div class="bg-white rounded-lg shadow p-4">
-        <img src="https://via.placeholder.com/300" alt="Product" class="rounded mb-4">
-        <h4 class="font-semibold text-lg">Product Name</h4>
-        <p class="text-gray-600">$39.99</p>
-        <button class="mt-4 w-full bg-indigo-600 text-white py-2 rounded hover:bg-indigo-700">
-          Add to Cart
-        </button>
+      <div class="bg-white rounded-lg shadow hover:shadow-lg transition">
+        <img src="https://images.unsplash.com/photo-1505740420928-5e560c06d30e"
+             class="w-full h-56 object-cover rounded-t-lg"
+             alt="Product">
+        <div class="p-4">
+          <h4 class="font-semibold text-lg">Headphones</h4>
+          <p class="text-gray-600">$149.99</p>
+          <button class="mt-4 w-full bg-indigo-600 text-white py-2 rounded hover:bg-indigo-700">
+            Add to Cart
+          </button>
+        </div>
       </div>
 
-      <div class="bg-white rounded-lg shadow p-4">
-        <img src="https://via.placeholder.com/300" alt="Product" class="rounded mb-4">
-        <h4 class="font-semibold text-lg">Product Name</h4>
-        <p class="text-gray-600">$29.99</p>
-        <button class="mt-4 w-full bg-indigo-600 text-white py-2 rounded hover:bg-indigo-700">
-          Add to Cart
-        </button>
+      <div class="bg-white rounded-lg shadow hover:shadow-lg transition">
+        <img src="https://images.unsplash.com/photo-1517336714731-489689fd1ca8"
+             class="w-full h-56 object-cover rounded-t-lg"
+             alt="Product">
+        <div class="p-4">
+          <h4 class="font-semibold text-lg">Laptop</h4>
+          <p class="text-gray-600">$899.99</p>
+          <button class="mt-4 w-full bg-indigo-600 text-white py-2 rounded hover:bg-indigo-700">
+            Add to Cart
+          </button>
+        </div>
       </div>
 
     </div>
   </section>
 
   <!-- Footer -->
-  <footer class="bg-gray-800 text-white py-6 text-center">
-    <p>© 2026 MyStore. All rights reserved.</p>
+  <footer class="bg-gray-800 text-white py-6">
+    <div class="max-w-7xl mx-auto px-4 text-center">
+      <p>© 2026 MyStore. All rights reserved.</p>
+    </div>
   </footer>
+
+  <!-- JavaScript -->
+  <script>
+    const menuBtn = document.getElementById("menuBtn");
+    const mobileMenu = document.getElementById("mobileMenu");
+
+    menuBtn.addEventListener("click", () => {
+      mobileMenu.classList.toggle("hidden");
+    });
+  </script>
 
 </body>
 </html>
